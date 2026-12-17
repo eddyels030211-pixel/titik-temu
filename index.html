@@ -5,250 +5,405 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Titik Temu</title>
+
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-margin:0;background:#17191b;color:#eee;
-font-family:Arial,sans-serif;line-height:1.7
+* {
+  box-sizing: border-box;
 }
-header{
-min-height:380px;padding:40px 20px;
-display:flex;flex-direction:column;
-justify-content:center;align-items:center;
-text-align:center;
-background:linear-gradient(#0008,#0009),
-url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1800&q=85') center/cover
+
+html {
+  scroll-behavior: smooth;
 }
-header h1{
-font:normal 48px Georgia,serif;
-letter-spacing:4px;margin:0
+
+body {
+  margin: 0;
+  background: #17191b;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
 }
-header p{color:#ddd;font-size:16px}
-nav{
-position:sticky;top:0;z-index:5;
-background:#202326;padding:14px;text-align:center;
-border-bottom:1px solid #383838
+
+header {
+  min-height: 280px;
+  padding: 75px 20px 60px;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.8)),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1800&q=85");
+  background-size: cover;
+  background-position: center;
 }
-nav a{
-color:#ddd;text-decoration:none;
-margin:0 14px;font-size:14px
+
+header h1 {
+  margin: 0;
+  font-size: 42px;
+  letter-spacing: 5px;
+  font-weight: 600;
 }
-nav a:hover{color:#d6b77e}
-.container{max-width:1150px;margin:auto;padding:35px 20px}
-h2{
-font:normal 30px Georgia,serif;
-border-bottom:1px solid #444;
-padding-bottom:12px;margin-top:15px
+
+header p {
+  margin-top: 12px;
+  color: #ccc;
+  font-size: 15px;
+  letter-spacing: 1px;
 }
-.intro{color:#aaa;max-width:700px;margin-bottom:25px}
-.grid{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:22px;margin:25px 0 55px
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 14px;
+  background: #202326;
+  border-bottom: 1px solid #333;
 }
-.card{
-background:#222629;border:1px solid #363b3e;
-border-radius:9px;overflow:hidden;
-transition:transform .2s
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
 }
-.card:hover{transform:translateY(-4px)}
-.card img{
-width:100%;height:190px;object-fit:cover;
-display:block
+
+nav a:hover {
+  color: #fff;
 }
-.card-content{padding:18px}
-.tag{
-font-size:11px;color:#c9a875;
-letter-spacing:1px;text-transform:uppercase
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 45px 22px;
 }
-.card h3{
-font-size:17px;line-height:1.5;margin:8px 0 10px
+
+.section-title {
+  margin: 0 0 25px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #393d40;
+  font-size: 23px;
+  font-weight: 500;
+  letter-spacing: 1px;
 }
-.card h3 a{color:#eee;text-decoration:none}
-.card h3 a:hover{color:#d6b77e}
-.card p{font-size:14px;color:#aaa;margin:0}
-.read{
-display:inline-block;margin-top:15px;
-font-size:13px;color:#d6b77e;text-decoration:none
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
 }
-#tentang{
-background:#222629;border:1px solid #363b3e;
-border-radius:9px;padding:25px;margin-top:45px
+
+.card {
+  overflow: hidden;
+  background: #222629;
+  border: 1px solid #34393d;
+  border-radius: 7px;
+  transition: transform .25s, border-color .25s;
 }
-#tentang p{color:#bbb}
-footer{
-text-align:center;color:#888;
-padding:30px 15px;margin-top:35px;
-border-top:1px solid #333;font-size:13px
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #777;
 }
-@media(max-width:800px){
-.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #303438;
 }
-@media(max-width:550px){
-header{min-height:290px}
-header h1{font-size:36px}
-nav a{margin:0 8px;font-size:13px}
-.container{padding:25px 15px}
-.grid{grid-template-columns:1fr;gap:18px}
-.card img{height:210px}
+
+.card-content {
+  padding: 20px;
+}
+
+.tag {
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  margin: 9px 0 12px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.card h3 a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.card h3 a:hover {
+  color: #c5c5c5;
+}
+
+.card p {
+  margin: 0 0 18px;
+  color: #b9b9b9;
+  font-size: 13px;
+}
+
+.read-more {
+  color: #ddd;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+.about {
+  max-width: 800px;
+  color: #c6c6c6;
+  font-size: 15px;
+}
+
+.about p {
+  margin-bottom: 18px;
+}
+
+footer {
+  padding: 25px 15px;
+  text-align: center;
+  color: #888;
+  background: #111315;
+  border-top: 1px solid #303438;
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  header {
+    min-height: 230px;
+    padding-top: 65px;
+  }
+
+  header h1 {
+    font-size: 31px;
+  }
+
+  nav {
+    gap: 25px;
+  }
+
+  .container {
+    padding: 35px 16px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card img {
+    height: 210px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>TITIK TEMU</h1>
-<p>Ruang perkongsian ilmu, pandangan dan kehidupan.</p>
+  <h1>TITIK TEMU</h1>
+  <p>Ruang perkongsian ilmu, pandangan dan kehidupan.</p>
 </header>
 
 <nav>
-<a href="#artikel">Artikel</a>
-<a href="#cerpen">Cerpen</a>
-<a href="#tentang">Tentang</a>
+  <a href="#artikel">Artikel</a>
+  <a href="#cerpen">Cerpen</a>
+  <a href="#tentang">Tentang</a>
 </nav>
 
-<main class="container">
+<main>
 
-<section id="artikel">
-<h2>Artikel</h2>
-<p class="intro">
-Catatan tentang kehidupan, hubungan, keluarga, agama dan perkara-perkara yang sering kita fikirkan.
-</p>
+<section class="container" id="artikel">
+  <h2 class="section-title">ARTIKEL</h2>
 
-<div class="grid">
+  <div class="grid">
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80" alt="Pasangan">
-<div class="card-content">
-<span class="tag">Hubungan & Perkahwinan</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/16/jangan-kalah-dengan-pelacur/" target="_blank">JANGAN KALAH DENGAN PELACUR</a></h3>
-<p>Memahami peranan pasangan, keperluan suami dan keintiman dalam rumah tangga.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/16/jangan-kalah-dengan-pelacur/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/nusyuz-antara-hukum-hak-dan-keadilan.webp" alt="Ilustrasi suami isteri dan al-Quran">
+      <div class="card-content">
+        <span class="tag">Islam & Perkahwinan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/17/nusyuz/" target="_blank">NUSYUZ: ANTARA HUKUM, HAK DAN KEADILAN</a></h3>
+        <p>Memahami nusyuz melalui al-Quran, tanggungjawab suami isteri dan prinsip keadilan dalam rumah tangga.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/17/nusyuz/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=80" alt="Cahaya pagi">
-<div class="card-content">
-<span class="tag">Agama & Kehidupan</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/15/mengenal-diri-menemu-tuhan-tanda-kebesaran-allah/" target="_blank">MENGENAL DIRI, MENUJU TUHAN: MELIHAT TANDA-TANDA KEBESARAN ALLAH</a></h3>
-<p>Melihat kehidupan dan diri sendiri sebagai jalan mengenali kebesaran Allah.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/15/mengenal-diri-menemu-tuhan-tanda-kebesaran-allah/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/jangan-kalah-dengan-pelacur.webp" alt="Ilustrasi kehidupan rumah tangga">
+      <div class="card-content">
+        <span class="tag">Perkahwinan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/16/jangan-kalah-dengan-pelacur/" target="_blank">JANGAN KALAH DENGAN PELACUR</a></h3>
+        <p>Memahami peranan isteri, keperluan suami dan keintiman dalam membina rumah tangga yang saling membahagiakan.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/16/jangan-kalah-dengan-pelacur/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Pemandangan alam">
-<div class="card-content">
-<span class="tag">Renungan</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/14/jangan-terikat-pada-kurniaan-hingga-terlupa-kepada-yang-mengurniakan/" target="_blank">JANGAN TERIKAT PADA KURNIAAN, HINGGA TERLUPA KEPADA YANG MENGURNIAKAN</a></h3>
-<p>Tentang nikmat yang kita miliki dan Dia yang mengurniakannya.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/14/jangan-terikat-pada-kurniaan-hingga-terlupa-kepada-yang-mengurniakan/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/mengenal-diri-menuju-tuhan.webp" alt="Pemandangan lembah dan banjaran gunung">
+      <div class="card-content">
+        <span class="tag">Renungan & Ketuhanan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/15/mengenal-diri-menuju-tuhan-tanda-kebesaran-allah/" target="_blank">MENGENAL DIRI, MENUJU TUHAN</a></h3>
+        <p>Mengajak kita melihat diri dan alam sekeliling dengan lebih mendalam, lalu merenungkan tanda-tanda kebesaran Allah.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/15/mengenal-diri-menuju-tuhan-tanda-kebesaran-allah/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Ruang kediaman">
-<div class="card-content">
-<span class="tag">Rumah Tangga</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/14/suami-isteri-sama-sama-bekerja-tapi-siapa-yang-memikul-tanggungjawab-rumah/" target="_blank">SUAMI ISTERI SAMA-SAMA BEKERJA, TAPI SIAPA YANG MEMIKUL TANGGUNGJAWAB RUMAH?</a></h3>
-<p>Melihat semula pembahagian tanggungjawab dalam kehidupan berkeluarga.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/14/suami-isteri-sama-sama-bekerja-tapi-siapa-yang-memikul-tanggungjawab-rumah/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/452315711_1797248503349333.jpg" alt="Renungan alam dan kurniaan Allah">
+      <div class="card-content">
+        <span class="tag">Kehidupan & Ketuhanan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/14/jangan-terikat-pada-kurniaan-hingga-terlupa-kepada-yang-mengurniakan/" target="_blank">JANGAN TERIKAT PADA KURNIAAN, HINGGA TERLUPA KEPADA YANG MENGURNIAKAN</a></h3>
+        <p>Renungan tentang cinta, kehilangan dan syukur: menghargai kurniaan tanpa melupakan Allah, Yang Maha Mengurniakan.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/14/jangan-terikat-pada-kurniaan-hingga-terlupa-kepada-yang-mengurniakan/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="Potret wanita">
-<div class="card-content">
-<span class="tag">Hubungan</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/14/lelaki-dan-perempuan-siapa-lebih-pandai-mencari-alasan-untuk-curang/" target="_blank">LELAKI DAN PEREMPUAN: SIAPA LEBIH PANDAI MENCARI ALASAN UNTUK CURANG?</a></h3>
-<p>Menyentuh soal kecurangan tanpa meletakkan kesalahan pada satu pihak sahaja.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/14/lelaki-dan-perempuan-siapa-lebih-pandai-mencari-alasan-untuk-curang/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/325856187_1797246810584913.jpg" alt="Suami isteri pulang bekerja">
+      <div class="card-content">
+        <span class="tag">Rumah Tangga</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/14/suami-isteri-sama-sama-bekerja-tapi-siapa-yang-memikul-tanggungjawab-rumah/" target="_blank">SUAMI ISTERI SAMA-SAMA BEKERJA, TAPI SIAPA YANG MEMIKUL TANGGUNGJAWAB RUMAH?</a></h3>
+        <p>Apabila suami dan isteri sama-sama penat mencari rezeki, bagaimana pula tanggungjawab menguruskan rumah?</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/14/suami-isteri-sama-sama-bekerja-tapi-siapa-yang-memikul-tanggungjawab-rumah/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=80" alt="Keluarga">
-<div class="card-content">
-<span class="tag">Rumah Tangga</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/14/isteri-pasangan-hidup-atau-penerima-kehidupan/" target="_blank">ISTERI: PASANGAN HIDUP ATAU SEKADAR PENERIMA KEHIDUPAN?</a></h3>
-<p>Memahami peranan isteri sebagai pasangan dalam membina kehidupan bersama.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/14/isteri-pasangan-hidup-atau-penerima-kehidupan/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/lelaki-perempuan-alasan-curang.webp" alt="Lelaki dan wanita di hadapan cermin retak">
+      <div class="card-content">
+        <span class="tag">Hubungan & Kesetiaan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/14/lelaki-dan-perempuan-siapa-lebih-pandai-mencari-alasan-untuk-curang/" target="_blank">LELAKI DAN PEREMPUAN: SIAPA LEBIH PANDAI MENCARI ALASAN UNTUK CURANG?</a></h3>
+        <p>Satu renungan santai tentang kesunyian, pengkhianatan dan tanggungjawab terhadap pilihan sendiri.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/14/lelaki-dan-perempuan-siapa-lebih-pandai-mencari-alasan-untuk-curang/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Ruang kerja">
-<div class="card-content">
-<span class="tag">Rumah Tangga</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/13/suami-ketua-keluarga-atau-sekadar-penyedia-kehidupan/" target="_blank">SUAMI: KETUA KELUARGA ATAU SEKADAR PENYEDIA KEHIDUPAN?</a></h3>
-<p>Menelusuri tanggungjawab seorang suami dalam memimpin keluarga.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/13/suami-ketua-keluarga-atau-sekadar-penyedia-kehidupan/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/113534282_1797228810319297.jpg" alt="Ilustrasi wanita dan pasangan suami isteri">
+      <div class="card-content">
+        <span class="tag">Perkahwinan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/14/isteri-pasangan-hidup-atau-penerima-kehidupan/" target="_blank">ISTERI: PASANGAN HIDUP ATAU SEKADAR PENERIMA KEHIDUPAN?</a></h3>
+        <p>Memahami hak, amanah dan tanggungjawab sebagai seorang isteri sebelum melangkah ke alam perkahwinan.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/14/isteri-pasangan-hidup-atau-penerima-kehidupan/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="Cahaya dan suasana">
-<div class="card-content">
-<span class="tag">Cinta & Ketenangan</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/13/manusia-mencari-cinta-tetapi-terlupa-mencari-ketenangan/" target="_blank">MANUSIA MENCARI CINTA, TETAPI TERLUPA MENCARI KETENANGAN</a></h3>
-<p>Antara cinta, ketenangan dan makna sebuah hubungan.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/13/manusia-mencari-cinta-tetapi-terlupa-mencari-ketenangan/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/sela-suami-ketua-keluarga.webp" alt="Suami isteri duduk berjauhan">
+      <div class="card-content">
+        <span class="tag">Perkahwinan & Masyarakat</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/13/suami-ketua-keluarga-atau-sekadar-penyedia-kehidupan/" target="_blank">SUAMI: KETUA KELUARGA ATAU SEKADAR PENYEDIA KEHIDUPAN?</a></h3>
+        <p>Menelusuri perubahan jangkaan terhadap lelaki, fenomena provider dan realiti institusi perkahwinan dalam masyarakat moden.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/13/suami-ketua-keluarga-atau-sekadar-penyedia-kehidupan/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?auto=format&fit=crop&w=900&q=80" alt="Pasangan berjalan bersama">
-<div class="card-content">
-<span class="tag">Islam & Perkahwinan</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/13/taaruf-lebih-daripada-sekadar-mengenali/" target="_blank">TA’ARUF: LEBIH DARIPADA SEKADAR MENGENALI</a></h3>
-<p>Mengenali pasangan, memahami keluarga dan mempersiapkan diri menuju perkahwinan.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/13/taaruf-lebih-daripada-sekadar-mengenali/" target="_blank">Baca tulisan →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/sela-manusia-mencari-cinta-ketenangan.webp" alt="Lelaki berdiri di hadapan tingkap pada waktu malam">
+      <div class="card-content">
+        <span class="tag">Cinta & Ketenangan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/13/manusia-mencari-cinta-tetapi-terlupa-mencari-ketenangan/" target="_blank">MANUSIA MENCARI CINTA, TETAPI TERLUPA MENCARI KETENANGAN</a></h3>
+        <p>Surah Ar-Rum ayat 21 mengingatkan bahawa sebuah hubungan juga perlu dibina atas sakinah, mawaddah dan rahmah.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/13/manusia-mencari-cinta-tetapi-terlupa-mencari-ketenangan/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
 
-</div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/sela-taaruf-featured.webp" alt="Lelaki dan wanita berbual dengan sopan">
+      <div class="card-content">
+        <span class="tag">Islam & Perkahwinan</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/13/taaruf-lebih-daripada-sekadar-mengenali/" target="_blank">TA'ARUF: LEBIH DARIPADA SEKADAR MENGENALI</a></h3>
+        <p>Ta'aruf bukan sekadar proses berkenalan. Ia ruang untuk memahami prinsip, akhlak, keserasian dan latar belakang keluarga.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/13/taaruf-lebih-daripada-sekadar-mengenali/" target="_blank">Baca tulisan →</a>
+      </div>
+    </article>
+
+  </div>
 </section>
 
-<section id="cerpen">
-<h2>Cerpen</h2>
-<p class="intro">Cerita tentang manusia, perasaan, kehilangan dan perjalanan kehidupan.</p>
+<section class="container" id="cerpen">
+  <h2 class="section-title">CERPEN</h2>
 
-<div class="grid">
+  <div class="grid">
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80" alt="Laut dan ombak">
-<div class="card-content">
-<span class="tag">Cerpen</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/15/izinkan-aku-menangis/" target="_blank">IZINKAN AKU MENANGIS</a></h3>
-<p>Sebuah kisah tentang perasaan yang memerlukan ruang untuk diluahkan.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/15/izinkan-aku-menangis/" target="_blank">Baca cerpen →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/izinkan-aku-menangis-cerpen.webp" alt="Seorang suami duduk di birai katil">
+      <div class="card-content">
+        <span class="tag">Cerpen</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/15/izinkan-aku-menangis/" target="_blank">IZINKAN AKU MENANGIS</a></h3>
+        <p>Seorang suami yang terlalu lama berusaha membahagiakan isterinya akhirnya meminta satu perkara: ruang untuk mengakui bahawa dia juga penat.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/15/izinkan-aku-menangis/" target="_blank">Baca cerpen →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80" alt="Jalan dalam hutan">
-<div class="card-content">
-<span class="tag">Cerpen</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/15/yang-pergi-dan-yang-tinggal/" target="_blank">YANG PERGI DAN YANG TINGGAL</a></h3>
-<p>Tentang kehilangan, kenangan dan mereka yang masih meneruskan kehidupan.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/15/yang-pergi-dan-yang-tinggal/" target="_blank">Baca cerpen →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/381933681_1797316106627334.jpg" alt="Ilustrasi cerpen Yang Pergi dan Yang Tinggal">
+      <div class="card-content">
+        <span class="tag">Cerpen</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/15/yang-pergi-dan-yang-tinggal/" target="_blank">YANG PERGI DAN YANG TINGGAL</a></h3>
+        <p>Kisah Amir yang dikhianati selepas 12 tahun perkahwinan, belajar menerima kehilangan tanpa menghukum seluruh dirinya.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/15/yang-pergi-dan-yang-tinggal/" target="_blank">Baca cerpen →</a>
+      </div>
+    </article>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Laluan di alam terbuka">
-<div class="card-content">
-<span class="tag">Cerpen</span>
-<h3><a href="https://perspektif9.wordpress.com/2026/12/14/anda-tidak-gagal-perkahwinan-berakhir-cerpen-isteri-dicurangi/" target="_blank">ANDA TIDAK GAGAL, CUMA PERKAHWINAN ITU TELAH BERAKHIR</a></h3>
-<p>Kisah tentang pengakhiran sebuah perkahwinan dan kehidupan selepasnya.</p>
-<a class="read" href="https://perspektif9.wordpress.com/2026/12/14/anda-tidak-gagal-perkahwinan-berakhir-cerpen-isteri-dicurangi/" target="_blank">Baca cerpen →</a>
-</div></div>
+    <article class="card">
+      <img src="https://perspektif9.wordpress.com/wp-content/uploads/2026/12/909392347_1797223932780527.jpg" alt="Ilustrasi cerpen Anda Tidak Gagal">
+      <div class="card-content">
+        <span class="tag">Cerpen</span>
+        <h3><a href="https://perspektif9.wordpress.com/2026/12/14/anda-tidak-gagal-perkahwinan-berakhir-cerpen-isteri-dicurangi/" target="_blank">ANDA TIDAK GAGAL, CUMA PERKAHWINAN ITU TELAH BERAKHIR</a></h3>
+        <p>Cerpen tentang Sarah, seorang isteri yang dikhianati, dan perjalanannya mencari semula kekuatan selepas perkahwinannya berakhir.</p>
+        <a class="read-more" href="https://perspektif9.wordpress.com/2026/12/14/anda-tidak-gagal-perkahwinan-berakhir-cerpen-isteri-dicurangi/" target="_blank">Baca cerpen →</a>
+      </div>
+    </article>
 
-</div>
+  </div>
 </section>
 
-<section id="tentang">
-<h2>Tentang Titik Temu</h2>
-<p>Titik Temu ialah ruang perkongsian ilmu, pandangan, pengalaman dan pemerhatian tentang kehidupan.</p>
-<p>Ilmu tak seharusnya tinggal diam di rak-rak perpustakaan semata-mata; ia harus dikongsi kepada umum.</p>
-<p>Tidak semestinya semua orang perlu bersetuju. Cukuplah jika sesuatu tulisan membuka ruang untuk kita berfikir dan melihat sesuatu perkara dari sudut yang berbeza.</p>
+<section class="container" id="tentang">
+  <h2 class="section-title">TENTANG TITIK TEMU</h2>
+
+  <div class="about">
+    <p>
+      Titik Temu ialah ruang perkongsian ilmu, pandangan,
+      pengalaman dan pemerhatian tentang kehidupan.
+    </p>
+
+    <p>
+      Penulisan di sini disampaikan dalam bahasa yang mudah,
+      santai dan terus kepada perkara yang ingin dibincangkan.
+      Bukan untuk mengajar sesiapa, tetapi sebagai ruang
+      berkongsi dan berfikir bersama.
+    </p>
+
+    <p>
+      Ilmu tak seharusnya tinggal diam di rak-rak perpustakaan
+      semata-mata; ia harus dikongsi kepada umum.
+    </p>
+
+    <p>
+      Tidak semestinya semua orang perlu bersetuju.
+      Cukuplah jika sesuatu tulisan membuka ruang untuk kita
+      berfikir dan melihat sesuatu perkara dari sudut yang
+      berbeza.
+    </p>
+  </div>
 </section>
 
 </main>
 
 <footer>
-© 2026 Titik Temu. Ruang untuk berkongsi dan berfikir.
+  © 2026 Titik Temu. Ruang untuk berkongsi dan berfikir.
 </footer>
 
 </body>
